@@ -1,0 +1,3 @@
+id: sitewatcher
+name: SiteWatcher
+description: Self-hosted website uptime, response-time, TLS and domain expiry monitoring.
