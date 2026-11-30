@@ -20,5 +20,6 @@
     "mautic",
     "elasticsearch",
     "grafana",
-    "ollama"
+    "ollama",
+    "sitewatcher"
 ]
